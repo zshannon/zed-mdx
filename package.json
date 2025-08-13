@@ -1,0 +1,12 @@
+{
+  "name": "zed-mdx",
+  "version": "0.1.0",
+  "description": "MDX language support for Zed with JSX syntax highlighting",
+  "keywords": ["zed", "mdx", "jsx", "markdown"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zshannon/zed-mdx"
+  },
+  "author": "zcs",
+  "license": "MIT"
+}

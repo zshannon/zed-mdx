@@ -1,0 +1,10 @@
+id = "mdx"
+name = "MDX"
+description = "MDX language support with JSX comments"
+version = "0.1.0"
+schema_version = 1
+authors = ["zcs"]
+
+[grammars.mdx]
+repository = "https://github.com/srazzak/tree-sitter-mdx"
+commit = "757563ca1d1c5afd87992e77f7b865e27d61943d"
